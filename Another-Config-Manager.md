@@ -1,8 +1,6 @@
-# Config Manager
+#Another Config Manager
 
 Another Config Manager (ACM) opens NeoForge `ModConfigSpec` trees: browse sections, edit values with a dirty session, Save/Undo, CSV tables for string lists, and declared color editors.
-
-Works on **Minecraft 26.1.2** and **1.21.1** (matching ACM + Library jars).
 
 ## Commands
 
