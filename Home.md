@@ -1,5 +1,11 @@
 # Another Config Manager
 
+> [!IMPORTANT]
+> ## 📖 This documentation has moved to [Another Mod Dev Wiki](https://www.anothermoddevwiki.eu/#/another-config-manager/Home)
+> The **recommended** place to read these docs is now **[anothermoddevwiki.eu](https://www.anothermoddevwiki.eu/#/another-config-manager/Home)**: better navigation, full-text search across all my mods, and a cleaner layout.
+>
+> This GitHub wiki is still kept up to date as a backup, but the website is the primary source.
+
 Another Config Manager (ACM) opens NeoForge `ModConfigSpec` trees: browse sections, edit values with a dirty session, Save/Undo, CSV tables for string lists, and declared color editors.
 
 ## Commands
